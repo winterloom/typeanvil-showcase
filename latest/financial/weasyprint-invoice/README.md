@@ -1,6 +1,6 @@
 # WeasyPrint Invoice
 
-TypeAnvil `v2026.11.0`, beside the Prince reference render (unscored).
+TypeAnvil `v2026.12.1`, beside the Prince reference render (unscored).
 
 | Page | TypeAnvil | Prince |
 |---|---|---|

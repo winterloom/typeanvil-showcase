@@ -1,6 +1,6 @@
-# TypeAnvil v2026.11.0
+# TypeAnvil v2026.12.1
 
-Rendered showcase documents for [v2026.11.0](https://github.com/whitelodge-esoteric/typeanvil/releases/tag/v2026.11.0).
+Rendered showcase documents for [v2026.12.1](https://github.com/winterloom/typeanvil/releases/tag/v2026.12.1).
 
 | Document | Pages |
 |---|---|

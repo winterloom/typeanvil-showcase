@@ -1,8 +1,8 @@
 # TypeAnvil showcase
 
-Rendered output from [TypeAnvil](https://github.com/whitelodge-esoteric/typeanvil), a pure-Rust HTML to PDF engine for paged media: `@page`, fragmentation, running headers, footnotes, tables, and tagged PDF.
+Rendered output from [TypeAnvil](https://github.com/winterloom/typeanvil), a pure-Rust HTML to PDF engine for paged media: `@page`, fragmentation, running headers, footnotes, tables, and tagged PDF.
 
-Site: https://whitelodge-esoteric.github.io/typeanvil-showcase/
+Site: https://winterloom.github.io/typeanvil-showcase/
 
 Every release tag publishes its showcase documents here, rendered by the release binary at 150 DPI, next to a Prince reference render.
 
@@ -11,6 +11,7 @@ Every release tag publishes its showcase documents here, rendered by the release
 
 ## Versions
 
+- [v2026.12.1](versions/v2026.12.1/README.md)
 - [v2026.11.0](versions/v2026.11.0/README.md)
 - [v2026.10.2](versions/v2026.10.2/README.md)
 - [v2026.10.1](versions/v2026.10.1/README.md)
