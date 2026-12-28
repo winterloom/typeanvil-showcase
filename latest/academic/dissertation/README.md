@@ -1,6 +1,6 @@
 # Dissertation (generated, ~140 pp)
 
-TypeAnvil `v2026.12.1`, beside the Prince reference render (unscored).
+TypeAnvil `v2026.12.2`, beside the Prince reference render (unscored).
 
 Showing 10 of 166 pages: [full PDF (TypeAnvil)](full-typeanvil.pdf) / [full PDF (Prince)](full-prince.pdf).
 

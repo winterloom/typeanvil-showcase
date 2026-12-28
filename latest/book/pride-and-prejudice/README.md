@@ -1,6 +1,6 @@
 # Book — Pride and Prejudice (Gutenberg #1342)
 
-TypeAnvil `v2026.12.1`, beside the Prince reference render (unscored).
+TypeAnvil `v2026.12.2`, beside the Prince reference render (unscored).
 
 Showing 10 of 389 pages: [full PDF (TypeAnvil)](full-typeanvil.pdf) / [full PDF (Prince)](full-prince.pdf).
 

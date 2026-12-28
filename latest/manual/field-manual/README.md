@@ -1,6 +1,6 @@
 # Field Manual — FM 21-76 Survival
 
-TypeAnvil `v2026.12.1`, beside the Prince reference render (unscored).
+TypeAnvil `v2026.12.2`, beside the Prince reference render (unscored).
 
 Showing 10 of 213 pages: [full PDF (TypeAnvil)](full-typeanvil.pdf) / [full PDF (Prince)](full-prince.pdf).
 

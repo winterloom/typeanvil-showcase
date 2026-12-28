@@ -1,6 +1,6 @@
-# TypeAnvil v2026.12.1
+# TypeAnvil v2026.12.2
 
-Rendered showcase documents for [v2026.12.1](https://github.com/winterloom/typeanvil/releases/tag/v2026.12.1).
+Rendered showcase documents for [v2026.12.2](https://github.com/winterloom/typeanvil/releases/tag/v2026.12.2).
 
 | Document | Pages |
 |---|---|

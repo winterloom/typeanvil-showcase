@@ -11,6 +11,7 @@ Every release tag publishes its showcase documents here, rendered by the release
 
 ## Versions
 
+- [v2026.12.2](versions/v2026.12.2/README.md)
 - [v2026.12.1](versions/v2026.12.1/README.md)
 - [v2026.11.0](versions/v2026.11.0/README.md)
 - [v2026.10.2](versions/v2026.10.2/README.md)
